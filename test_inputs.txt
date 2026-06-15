@@ -1,0 +1,19 @@
+Test Case 1: Normal input
+Input: Pizza, Blue
+Expected: Information displayed with all fields populated
+Result: Pass
+
+Test Case 2: Empty input (first attempt)
+Input: "", "Burger", "Red"
+Expected: Validation catches empty food, re-prompts, then succeeds
+Result: Pass
+
+Test Case 3: Whitespace input
+Input: "  Taco  ", " Green "
+Expected: .strip() removes extra spaces, displays "Taco" and "Green"
+Result: Pass
+
+Test Case 4: Very long input
+Input: "Super extra long food name that goes on forever and ever", "Magenta"
+Expected: Displays full strings without truncation
+Result: Pass
